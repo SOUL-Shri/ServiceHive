@@ -1,0 +1,55 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "tagline": "Automated video editing tools for content creators",
+    "website": "https://autostream.io"
+  },
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "features": [
+        "10 videos per month",
+        "720p resolution output",
+        "Standard editing templates",
+        "Email support",
+        "Cloud storage: 20 GB"
+      ],
+      "ideal_for": "Individual creators just getting started"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution output",
+        "AI-generated captions",
+        "Priority 24/7 live support",
+        "Cloud storage: 500 GB",
+        "Advanced AI editing suite",
+        "Brand kit & custom watermarks"
+      ],
+      "ideal_for": "Full-time content creators and small teams"
+    }
+  ],
+  "policies": [
+    {
+      "topic": "Refund Policy",
+      "detail": "Refunds are available within the first 7 days of purchase. After 7 days, no refunds will be issued."
+    },
+    {
+      "topic": "Support",
+      "detail": "24/7 live support is exclusively available on the Pro plan. Basic plan users receive email support with a 24-hour response time."
+    },
+    {
+      "topic": "Billing",
+      "detail": "All plans are billed monthly. Annual billing options are not currently available."
+    },
+    {
+      "topic": "Cancellation",
+      "detail": "You may cancel your subscription at any time. Access continues until the end of the current billing period."
+    }
+  ]
+}
